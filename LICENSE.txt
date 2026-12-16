@@ -1,0 +1,18 @@
+LICENCIA DE USO - GYMFIT MANAGER (MIT License)
+
+Copyright (c) 2026 Laura Rubio Gallardo
+
+Por la presente se concede permiso, libre de cargos, a cualquier persona que
+obtenga una copia de este software y de los archivos de documentación asociados
+("GymFit Manager"), para utilizar el software sin restricción, incluyendo sin
+limitación los derechos a usar, copiar, modificar, fusionar, publicar y
+distribuir copias del software, sujeto a las siguientes condiciones:
+
+El aviso de copyright anterior y este aviso de permiso se incluirán en todas
+las copias o partes sustanciales del software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+IMPLÍCITA, INCLUYENDO PERO NO LIMITADO A GARANTÍAS DE COMERCIALIZACIÓN O
+IDONEIDAD PARA UN PROPÓSITO PARTICULAR. EN NINGÚN CASO EL AUTOR SERÁ
+RESPONSABLE DE NINGUNA RECLAMACIÓN, DAÑO U OTRA RESPONSABILIDAD DERIVADA DEL
+USO DE ESTE SOFTWARE.
