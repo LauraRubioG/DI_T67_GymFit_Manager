@@ -303,6 +303,7 @@ Los artefactos finales están publicados en GitHub Releases para su descarga dir
 
 ![Escritorio tras desinstalar](docs/capturas_instalador/13_escritorio_tras_desinstalar.png)
 
+
 ## Autora
 
 Laura Rubio Gallardo  
